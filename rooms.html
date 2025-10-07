@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms - Autumn Paradise Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="img/logo.jpg" alt="ogo" class="logo-img">Autumn Paradise</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="rooms.html">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+
+    <div class="container" style="margin-top: 140px;">
+        <h1 class="section-title">Our Rooms</h1>
+        <div class="row">
+
+            <div class="col-lg-3">
+                <div class="sidebar">
+                    <h3>Book Your Stay</h3>
+
+                    <div class="form-group">
+                        <label>Check-in Date</label>
+                        <input type="date" id="checkin">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Check-out Date</label>
+                        <input type="date" id="checkout">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Number of Guests</label>
+                        <select id="guests">
+                            <option value="">Select</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Meal Package</label>
+                        <select id="package">
+                            <option value="">Select</option>
+                            <option value="Room Only">Room Only</option>
+                            <option value="Breakfast">Breakfast</option>
+                            <option value="Half Board">Half Board</option>
+                            <option value="Full Board">Full Board</option>
+                        </select>
+                    </div>
+
+                    <div class="booking-note">
+                        <p><strong>📅 Ready to Book?</strong></p>
+                        <p style="font-size: 14px; margin: 5px 0 0 0;">Select your dates and choose a room</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-9">
+                <div class="room-grid">
+
+                    <div class="room-item">
+                        <img src="img/room1.jpg" alt="room1">
+                        <div class="room-info">
+                            <h4>Deluxe Suite</h4>
+                            <p>Room #101 • 2 Guests</p>
+                            <p class="price">$250/night</p>
+                            <span class="status-badge available">Available</span>
+                            <button class="book-button" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                                    data-room="101" data-type="Deluxe Suite" data-price="250">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="room-item">
+                        <img src="img/room2.jpg" alt="room2">
+                        <div class="room-info">
+                            <h4>Standard Double</h4>
+                            <p>Room #203 • 2 Guests</p>
+                            <p class="price">$150/night</p>
+                            <span class="status-badge available">Available</span>
+                            <button class="book-button" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                                    data-room="203" data-type="Standard Double" data-price="150">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="room-item">
+                        <img src="img/room3.jpg" alt="room3">
+                        <div class="room-info">
+                            <h4>Family Room</h4>
+                            <p>Room #305 • 4 Guests</p>
+                            <p class="price">$200/night</p>
+                            <span class="status-badge available">Available</span>
+                            <button class="book-button" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                                    data-room="305" data-type="Family Room" data-price="200">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="room-item">
+                        <img src="img/room4.jpg" alt="room4">
+                        <div class="room-info">
+                            <h4>Executive Suite</h4>
+                            <p>Room #102 • 2 Guests</p>
+                            <p class="price">$300/night</p>
+                            <span class="status-badge booked">Booked</span>
+                            <button class="book-button" disabled>Not Available</button>
+                        </div>
+                    </div>
+
+                    <div class="room-item">
+                        <img src="img/room5.jpg" alt="room5">
+                        <div class="room-info">
+                            <h4>Single Room</h4>
+                            <p>Room #204 • 1 Guest</p>
+                            <p class="price">$100/night</p>
+                            <span class="status-badge available">Available</span>
+                            <button class="book-button" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                                    data-room="204" data-type="Single Room" data-price="100">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="room-item">
+                        <img src="img/room6.jpg" alt="room6">
+                        <div class="room-info">
+                            <h4>Superior Double</h4>
+                            <p>Room #306 • 2 Guests</p>
+                            <p class="price">$180/night</p>
+                            <span class="status-badge available">Available</span>
+                            <button class="book-button" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                                    data-room="306" data-type="Superior Double" data-price="180">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Booking Confirmed!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="success">✓</div>
+                    <h4 style="text-align: center; margin-bottom: 20px;">Thank You!</h4>
+
+                    <div class="booking-details">
+                        <p><strong>Room:</strong> #<span id="modalRoom">101</span> - <span id="modalType">Deluxe Suite</span></p>
+                        <p><strong>Check-in:</strong> <span id="modalCheckin">2025-10-15</span></p>
+                        <p><strong>Check-out:</strong> <span id="modalCheckout">2025-10-18</span></p>
+                        <p><strong>Guests:</strong> <span id="modalGuests">2</span></p>
+                        <p><strong>Package:</strong> <span id="modalPackage">Breakfast</span></p>
+                        <p style="border-top: 2px solid #A27B5C; padding-top: 10px; margin-top: 10px;">
+                            <strong style="font-size: 18px;">Total:</strong>
+                            <span id="modalTotal" style="font-size: 18px; color: #A27B5C; font-weight: bold;">$750</span>
+                        </p>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h4>Autumn Paradise</h4>
+                <p>Your fall getaway destination</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>123 Marjanishvili Street<br>Tbilisi<br>555123456</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Autumn Paradise Hotel</p>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    var modal = document.getElementById('bookingModal');
+
+    modal.addEventListener('show.bs.modal', function (event) {
+        var button = event.relatedTarget;
+        var roomNum = button.getAttribute('data-room');
+        var roomType = button.getAttribute('data-type');
+        var price = button.getAttribute('data-price');
+
+        var checkin = document.getElementById('checkin').value || '2025-10-15';
+        var checkout = document.getElementById('checkout').value || '2025-10-18';
+        var guests = document.getElementById('guests').value || '2';
+        var packageType = document.getElementById('package').value || 'Room Only';
+
+        var date1 = new Date(checkin);
+        var date2 = new Date(checkout);
+        var nights = Math.ceil((date2 - date1) / (1000 * 60 * 60 * 24));
+        if (nights < 1) nights = 1;
+        var total = nights * price;
+
+        document.getElementById('modalRoom').textContent = roomNum;
+        document.getElementById('modalType').textContent = roomType;
+        document.getElementById('modalCheckin').textContent = checkin;
+        document.getElementById('modalCheckout').textContent = checkout;
+        document.getElementById('modalGuests').textContent = guests + ' Guest(s)';
+        document.getElementById('modalPackage').textContent = packageType;
+        document.getElementById('modalTotal').textContent = '$' + total + ' (' + nights + ' nights)';
+    });
+</script>
+
+</body>
+</html>
